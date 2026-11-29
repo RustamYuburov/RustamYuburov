@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rustam Yuburov</h1>
 <h3 align="center">💞️ Love programming and solving problems.</h3>
 
-- 👨‍💻 Right now I'm working as a backend developer at [Simple'Around](https://www.simplearound.com/)
+- 👨‍💻 Right now I'm working as a backend developer at [01.Tech](https://01.tech/)
 
 - ✏️ I’m currently learning Go through [Go Documentation](https://go.dev/doc/) and [The Way to Go](https://www.educative.io/courses/the-way-to-go) on Educative
 
